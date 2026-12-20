@@ -1,235 +1,210 @@
 ---
-import { 
-  Smartphone, 
-  Calendar, 
-  Database, 
-  ArrowRight, 
-  CheckCircle2, 
-  Cpu, 
+import {
+  ArrowRight,
   BookOpen,
   ExternalLink
 } from './icons';
 import ArchitectureTopology from './ArchitectureTopology.astro';
 ---
 
-<section id="featured-solution" class="py-20 md:py-24 border-t border-zinc-200 dark:border-zinc-800/80 bg-zinc-100/60 dark:bg-zinc-950/80 relative overflow-hidden transition-colors scroll-mt-16">
-  <!-- Ambient background glow accents -->
-  <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-gradient-to-r from-emerald-500/10 via-cyan-500/10 to-teal-500/5 blur-3xl opacity-60 dark:opacity-40 pointer-events-none" aria-hidden="true"></div>
-
-  <div class="container mx-auto px-4 sm:px-6 relative z-10">
-    <!-- Header Badge & Title Strip -->
-    <div class="max-w-3xl mb-14 space-y-4">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-50 dark:bg-cyan-950/50 border border-cyan-400/40 text-xs font-mono text-cyan-800 dark:text-cyan-300 shadow-[0_0_15px_rgba(6,182,212,0.15)]">
-        <Cpu class="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400" />
-        <span class="font-semibold tracking-wide uppercase">Featured Innovation • Engineering Lab</span>
+<section
+  id="featured-solution"
+  class="bg-[#F7F7F4] dark:bg-[#0E1116] text-[#0E1116] dark:text-[#F5F5F2] border-y border-[#0E1116]/10 dark:border-[#F5F5F2]/10 py-12 sm:py-16 scroll-mt-16 transition-colors"
+>
+  <div class="container mx-auto px-4 sm:px-6 max-w-6xl">
+    <!-- Section Header -->
+    <div class="max-w-3xl space-y-4 mb-8">
+      <div class="font-mono text-[11px] uppercase tracking-[0.18em] text-[#047857] dark:text-[#34D399]">
+        Featured Innovation &middot; Engineering Lab
       </div>
 
-      <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-900 dark:text-white leading-[1.15]">
+      <h2 class="font-serif text-3xl sm:text-5xl tracking-tight text-[#0E1116] dark:text-[#F5F5F2] leading-[1.08]">
         Custom Field Mobility &amp; Scheduling Platform for SAP S/4HANA
       </h2>
 
-      <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-300 leading-relaxed font-normal">
-        A bespoke, offline-first mobile field application paired with an interactive real-time Gantt scheduling console—engineered from the ground up as a high-velocity, lightweight companion and alternative to monolithic SAP SSAM and SAP MRS/RSH stacks.
+      <p class="font-sans text-base sm:text-lg text-[#525864] dark:text-[#9CA3AF] leading-relaxed">
+        A bespoke, offline-first mobile field application paired with an interactive real-time Gantt scheduling console&mdash;engineered from the ground up as a high-velocity, lightweight companion and alternative to monolithic SAP SSAM and SAP MRS/RSH stacks.
       </p>
+    </div>
 
-      <!-- Key Performance Highlights Strip -->
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 font-mono text-xs">
-        <div class="p-3 rounded-lg bg-white/80 dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/80 shadow-xs">
-          <div class="text-lg font-bold text-emerald-600 dark:text-emerald-400">&lt; 100ms</div>
-          <div class="text-zinc-500 text-[11px]">Local Write Latency</div>
-        </div>
-        <div class="p-3 rounded-lg bg-white/80 dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/80 shadow-xs">
-          <div class="text-lg font-bold text-cyan-600 dark:text-cyan-400">100% Offline</div>
-          <div class="text-zinc-500 text-[11px]">Field Autonomy</div>
-        </div>
-        <div class="p-3 rounded-lg bg-white/80 dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/80 shadow-xs">
-          <div class="text-lg font-bold text-zinc-900 dark:text-zinc-100">&lt; 25 MB</div>
-          <div class="text-zinc-500 text-[11px]">Client Binary Size</div>
-        </div>
-        <div class="p-3 rounded-lg bg-white/80 dark:bg-zinc-900/60 border border-zinc-200 dark:border-zinc-800/80 shadow-xs">
-          <div class="text-lg font-bold text-emerald-600 dark:text-emerald-400">Clean Core</div>
-          <div class="text-zinc-500 text-[11px]">S/4HANA PM &amp; CS</div>
-        </div>
+    <!-- Key Performance Metrics Strip -->
+    <div class="grid grid-cols-2 lg:grid-cols-4 border-y border-[#0E1116]/10 dark:border-[#F5F5F2]/15 divide-y lg:divide-y-0 lg:divide-x divide-[#0E1116]/10 dark:divide-[#F5F5F2]/15 mb-10">
+      <div class="py-5 pr-6 lg:px-6 first:lg:pl-0">
+        <div class="font-mono text-2xl sm:text-3xl font-medium text-[#047857] dark:text-[#34D399]">&lt; 100ms</div>
+        <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-[#525864] dark:text-[#9CA3AF] mt-1">Local Write Latency</div>
+      </div>
+      <div class="py-5 pl-4 lg:px-6 border-l border-[#0E1116]/10 dark:border-[#F5F5F2]/15 lg:border-l-0">
+        <div class="font-mono text-2xl sm:text-3xl font-medium text-[#0E1116] dark:text-[#F5F5F2]">100% Offline</div>
+        <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-[#525864] dark:text-[#9CA3AF] mt-1">Field Autonomy</div>
+      </div>
+      <div class="py-5 pr-6 lg:px-6">
+        <div class="font-mono text-2xl sm:text-3xl font-medium text-[#0E1116] dark:text-[#F5F5F2]">&lt; 25 MB</div>
+        <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-[#525864] dark:text-[#9CA3AF] mt-1">Client Binary Size</div>
+      </div>
+      <div class="py-5 pl-4 lg:px-6 border-l border-[#0E1116]/10 dark:border-[#F5F5F2]/15 lg:border-l-0">
+        <div class="font-mono text-2xl sm:text-3xl font-medium text-[#047857] dark:text-[#34D399]">Clean Core</div>
+        <div class="font-mono text-[11px] uppercase tracking-[0.1em] text-[#525864] dark:text-[#9CA3AF] mt-1">S/4HANA PM &amp; CS</div>
       </div>
     </div>
 
-    <!-- 3 Core Architecture Pillars Grid -->
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
-      <!-- Pillar 1: Field Mobile Application -->
-      <div class="card-surface card-glow-hover rounded-2xl p-6 sm:p-7 border border-zinc-200 dark:border-zinc-800/90 bg-white/90 dark:bg-zinc-900/50 flex flex-col justify-between group shadow-sm transition-all hover:border-emerald-500/50">
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <div class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 border border-emerald-200 dark:border-emerald-800/60 text-emerald-600 dark:text-emerald-400">
-              <Smartphone class="w-6 h-6" />
-            </div>
-            <span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800/50">
-              SSAM Companion / Alt
-            </span>
+    <!-- 3 Core Architecture Pillars (Hairline-Divided Columns) -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 border-b border-[#0E1116]/10 dark:border-[#F5F5F2]/15 divide-y lg:divide-y-0 lg:divide-x divide-[#0E1116]/10 dark:divide-[#F5F5F2]/15 mb-10">
+      <!-- Pillar 1 -->
+      <div class="py-6 lg:pr-8 flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.14em]">
+            <span class="text-[#047857] dark:text-[#34D399]">01</span>
+            <span class="text-[#525864] dark:text-[#9CA3AF] border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 rounded-sm px-2 py-0.5">SSAM Companion / Alt</span>
           </div>
 
           <div>
-            <h3 class="text-xl font-bold text-zinc-900 dark:text-white group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">
+            <h3 class="font-serif text-2xl text-[#0E1116] dark:text-[#F5F5F2] leading-snug">
               The Field Mobile Client
             </h3>
-            <p class="text-xs font-mono text-zinc-500 mt-0.5">Offline-Native Work Order Execution</p>
+            <p class="font-mono text-[11px] text-[#525864] dark:text-[#9CA3AF] mt-1">Offline-Native Work Order Execution</p>
           </div>
 
-          <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          <p class="font-sans text-sm text-[#525864] dark:text-[#9CA3AF] leading-relaxed">
             Engineered for lineworkers and technicians operating in zero-connectivity environments. Built on an encrypted local persistence layer with non-blocking delta synchronization, deterministic conflict resolution, and immediate local write guarantees.
           </p>
 
-          <div class="space-y-2 pt-2 border-t border-zinc-200 dark:border-zinc-800/60 text-xs">
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-              <span><strong>Execution Lifecycles:</strong> Work orders, operations, status changes, and technician reassignment.</span>
-            </div>
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-              <span><strong>Field Confirmations:</strong> Direct CATS labor time recording and measurement readings (IMRG).</span>
-            </div>
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
-              <span><strong>Inspection Checklists:</strong> Dynamic safety forms, JSA verifications, and photo attachments.</span>
-            </div>
-          </div>
+          <ul class="space-y-2 pt-2 border-t border-[#0E1116]/10 dark:border-[#F5F5F2]/10 font-sans text-xs text-[#0E1116]/85 dark:text-[#F5F5F2]/85 leading-relaxed">
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">Execution Lifecycles:</strong> Work orders, operations, status changes, and technician reassignment.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">Field Confirmations:</strong> Direct CATS labor time recording and measurement readings (IMRG).</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">Inspection Checklists:</strong> Dynamic safety forms, JSA verifications, and photo attachments.</span>
+            </li>
+          </ul>
         </div>
 
-        <div class="pt-5 mt-5 border-t border-zinc-200 dark:border-zinc-800/60">
-          <div class="flex flex-wrap gap-1.5">
-            <span class="tech-pill text-[10px]">Native Mobile</span>
-            <span class="tech-pill text-[10px]">Encrypted SQLite</span>
-            <span class="tech-pill text-[10px]">Delta Sync</span>
-            <span class="tech-pill text-[10px]">CATS Labor</span>
-            <span class="tech-pill text-[10px]">Offline-First</span>
-          </div>
+        <div class="flex flex-wrap gap-1.5 pt-3 border-t border-[#0E1116]/10 dark:border-[#F5F5F2]/10">
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Native Mobile</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Encrypted SQLite</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Delta Sync</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">CATS Labor</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Offline-First</span>
         </div>
       </div>
 
-      <!-- Pillar 2: Dispatch & Gantt Scheduling Engine -->
-      <div class="card-surface card-glow-hover rounded-2xl p-6 sm:p-7 border border-zinc-200 dark:border-zinc-800/90 bg-white/90 dark:bg-zinc-900/50 flex flex-col justify-between group shadow-sm transition-all hover:border-cyan-500/50">
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <div class="p-3 rounded-xl bg-cyan-50 dark:bg-cyan-950/60 border border-cyan-200 dark:border-cyan-800/60 text-cyan-600 dark:text-cyan-400">
-              <Calendar class="w-6 h-6" />
-            </div>
-            <span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-cyan-50 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-400 border border-cyan-200 dark:border-cyan-800/50">
-              MRS / RSH Companion / Alt
-            </span>
+      <!-- Pillar 2 -->
+      <div class="py-6 lg:px-8 flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.14em]">
+            <span class="text-[#047857] dark:text-[#34D399]">02</span>
+            <span class="text-[#525864] dark:text-[#9CA3AF] border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 rounded-sm px-2 py-0.5">MRS / RSH Companion / Alt</span>
           </div>
 
           <div>
-            <h3 class="text-xl font-bold text-zinc-900 dark:text-white group-hover:text-cyan-600 dark:group-hover:text-cyan-400 transition-colors">
+            <h3 class="font-serif text-2xl text-[#0E1116] dark:text-[#F5F5F2] leading-snug">
               Dispatch &amp; Scheduling Engine
             </h3>
-            <p class="text-xs font-mono text-zinc-500 mt-0.5">Interactive Reactive Gantt Console</p>
+            <p class="font-mono text-[11px] text-[#525864] dark:text-[#9CA3AF] mt-1">Interactive Reactive Gantt Console</p>
           </div>
 
-          <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          <p class="font-sans text-sm text-[#525864] dark:text-[#9CA3AF] leading-relaxed">
             A high-performance visual dispatch board for maintenance supervisors and dispatch coordinators. Replaces cumbersome legacy planning tables with responsive drag-and-drop crew leveling, capacity calculations, and live field status tracking.
           </p>
 
-          <div class="space-y-2 pt-2 border-t border-zinc-200 dark:border-zinc-800/60 text-xs">
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
-              <span><strong>Visual Gantt Scheduling:</strong> Drag-and-drop operations across crew timelines, shifts, and dates.</span>
-            </div>
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
-              <span><strong>Live Status Back-Propagation:</strong> Dispatched → En Route → On-Site → Completed live updates.</span>
-            </div>
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400 shrink-0 mt-0.5" />
-              <span><strong>Work Center Leveling:</strong> Instant overload alerts with dynamic shift capacity rebalancing.</span>
-            </div>
-          </div>
+          <ul class="space-y-2 pt-2 border-t border-[#0E1116]/10 dark:border-[#F5F5F2]/10 font-sans text-xs text-[#0E1116]/85 dark:text-[#F5F5F2]/85 leading-relaxed">
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">Visual Gantt Scheduling:</strong> Drag-and-drop operations across crew timelines, shifts, and dates.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">Live Status Back-Propagation:</strong> Dispatched &rarr; En Route &rarr; On-Site &rarr; Completed live updates.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">Work Center Leveling:</strong> Instant overload alerts with dynamic shift capacity rebalancing.</span>
+            </li>
+          </ul>
         </div>
 
-        <div class="pt-5 mt-5 border-t border-zinc-200 dark:border-zinc-800/60">
-          <div class="flex flex-wrap gap-1.5">
-            <span class="tech-pill text-[10px]">Reactive Gantt</span>
-            <span class="tech-pill text-[10px]">Real-Time Dispatch</span>
-            <span class="tech-pill text-[10px]">Crew Leveling</span>
-            <span class="tech-pill text-[10px]">Shift Planning</span>
-            <span class="tech-pill text-[10px]">Live Telemetry</span>
-          </div>
+        <div class="flex flex-wrap gap-1.5 pt-3 border-t border-[#0E1116]/10 dark:border-[#F5F5F2]/10">
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Reactive Gantt</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Real-Time Dispatch</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Crew Leveling</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Shift Planning</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Live Telemetry</span>
         </div>
       </div>
 
-      <!-- Pillar 3: S/4HANA Integration Layer -->
-      <div class="card-surface card-glow-hover rounded-2xl p-6 sm:p-7 border border-zinc-200 dark:border-zinc-800/90 bg-white/90 dark:bg-zinc-900/50 flex flex-col justify-between group shadow-sm transition-all hover:border-emerald-500/50">
-        <div class="space-y-4">
-          <div class="flex items-center justify-between">
-            <div class="p-3 rounded-xl bg-teal-50 dark:bg-teal-950/60 border border-teal-200 dark:border-teal-800/60 text-teal-600 dark:text-teal-400">
-              <Database class="w-6 h-6" />
-            </div>
-            <span class="text-[10px] font-mono uppercase tracking-wider px-2 py-0.5 rounded bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-400 border border-teal-200 dark:border-teal-800/50">
-              Clean Core Architecture
-            </span>
+      <!-- Pillar 3 -->
+      <div class="py-6 lg:pl-8 flex flex-col justify-between space-y-5">
+        <div class="space-y-3">
+          <div class="flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.14em]">
+            <span class="text-[#047857] dark:text-[#34D399]">03</span>
+            <span class="text-[#525864] dark:text-[#9CA3AF] border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 rounded-sm px-2 py-0.5">Clean Core Architecture</span>
           </div>
 
           <div>
-            <h3 class="text-xl font-bold text-zinc-900 dark:text-white group-hover:text-teal-600 dark:group-hover:text-teal-400 transition-colors">
+            <h3 class="font-serif text-2xl text-[#0E1116] dark:text-[#F5F5F2] leading-snug">
               S/4HANA Enterprise Gateway
             </h3>
-            <p class="text-xs font-mono text-zinc-500 mt-0.5">High-Throughput Clean Core Integration</p>
+            <p class="font-mono text-[11px] text-[#525864] dark:text-[#9CA3AF] mt-1">High-Throughput Clean Core Integration</p>
           </div>
 
-          <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          <p class="font-sans text-sm text-[#525864] dark:text-[#9CA3AF] leading-relaxed">
             A resilient, decoupled communication layer connecting front-end applications to SAP S/4HANA Plant Maintenance (PM) and Customer Service (CS). Built without core modifications, using standardized BAPIs, OData services, and transactional safety queues.
           </p>
 
-          <div class="space-y-2 pt-2 border-t border-zinc-200 dark:border-zinc-800/60 text-xs">
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-teal-600 dark:text-teal-400 shrink-0 mt-0.5" />
-              <span><strong>SAP PM/CS Objects:</strong> Maintenance Orders, Operations, Equipment, FLOCs, and Long Texts.</span>
-            </div>
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-teal-600 dark:text-teal-400 shrink-0 mt-0.5" />
-              <span><strong>Inventory &amp; MIGO:</strong> Reservation staging, goods issue confirmations, and stock availability checks.</span>
-            </div>
-            <div class="flex items-start gap-2 text-zinc-700 dark:text-zinc-300">
-              <CheckCircle2 class="w-3.5 h-3.5 text-teal-600 dark:text-teal-400 shrink-0 mt-0.5" />
-              <span><strong>Resilient Queue:</strong> Guaranteed at-least-once message delivery with automated retry &amp; error triage.</span>
-            </div>
-          </div>
+          <ul class="space-y-2 pt-2 border-t border-[#0E1116]/10 dark:border-[#F5F5F2]/10 font-sans text-xs text-[#0E1116]/85 dark:text-[#F5F5F2]/85 leading-relaxed">
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">SAP PM/CS Objects:</strong> Maintenance Orders, Operations, Equipment, FLOCs, and Long Texts.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">Inventory &amp; MIGO:</strong> Reservation staging, goods issue confirmations, and stock availability checks.</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <span class="font-mono text-[#047857] dark:text-[#34D399] shrink-0">—</span>
+              <span><strong class="text-[#0E1116] dark:text-[#F5F5F2] font-semibold">Resilient Queue:</strong> Guaranteed at-least-once message delivery with automated retry &amp; error triage.</span>
+            </li>
+          </ul>
         </div>
 
-        <div class="pt-5 mt-5 border-t border-zinc-200 dark:border-zinc-800/60">
-          <div class="flex flex-wrap gap-1.5">
-            <span class="tech-pill text-[10px]">S/4HANA PM &amp; CS</span>
-            <span class="tech-pill text-[10px]">OData / REST</span>
-            <span class="tech-pill text-[10px]">BAPI Handlers</span>
-            <span class="tech-pill text-[10px]">Transactional Queue</span>
-            <span class="tech-pill text-[10px]">OAuth2 / SAML</span>
-          </div>
+        <div class="flex flex-wrap gap-1.5 pt-3 border-t border-[#0E1116]/10 dark:border-[#F5F5F2]/10">
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">S/4HANA PM &amp; CS</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">OData / REST</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">BAPI Handlers</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">Transactional Queue</span>
+          <span class="rounded-sm border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 px-2 py-0.5 font-mono text-[10px] text-[#525864] dark:text-[#9CA3AF]">OAuth2 / SAML</span>
         </div>
       </div>
     </div>
 
-    <!-- Architectural Topology Diagram Card -->
-    <div class="card-surface rounded-2xl p-6 sm:p-8 border border-zinc-200 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-900/40 mb-12 shadow-sm space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-zinc-200 dark:border-zinc-800/70 pb-4">
-        <div class="flex items-center gap-2.5 text-xs font-mono uppercase tracking-wider text-zinc-900 dark:text-zinc-200 font-semibold">
-          <Cpu class="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-          <span>System Topology: Decoupled Multi-Tier Architecture</span>
+    <!-- System Topology Diagram (Native Inline SVG — Dark Frame Preserved for Dark Vector Diagram) -->
+    <div class="space-y-3 mb-10">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-2.5 border-b border-[#0E1116]/10 dark:border-[#F5F5F2]/10">
+        <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-[#0E1116] dark:text-[#F5F5F2]">
+          System Topology: Decoupled Multi-Tier Architecture
         </div>
-        <div class="flex items-center gap-3">
-          <span class="text-[11px] font-mono text-zinc-500">Sub-Second Sync Flow</span>
-          <a 
-            href="/images/architecture-topology.svg" 
-            target="_blank" 
+        <div class="flex items-center gap-4 font-mono text-[11px]">
+          <span class="text-[#525864] dark:text-[#9CA3AF]">Sub-Second Sync Flow</span>
+          <a
+            href="/images/architecture-topology.svg"
+            target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 text-xs font-mono text-emerald-600 dark:text-emerald-400 hover:underline"
+            class="inline-flex items-center gap-1.5 text-[#047857] dark:text-[#34D399] hover:opacity-75 transition-opacity"
             title="Open architecture diagram in new tab"
           >
             <span>Open Vector SVG</span>
             <ExternalLink class="w-3.5 h-3.5" />
           </a>
-          <a 
-            href="/images/architecture-topology.png" 
-            target="_blank" 
+          <a
+            href="/images/architecture-topology.png"
+            target="_blank"
             download="sabarishk-architecture-topology.png"
-            class="hidden sm:inline-flex items-center gap-1.5 text-xs font-mono text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300 hover:underline"
+            class="hidden sm:inline-flex items-center gap-1.5 text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2] transition-colors"
             title="Download high-resolution 2560px PNG"
           >
             <span>Download PNG</span>
@@ -237,18 +212,17 @@ import ArchitectureTopology from './ArchitectureTopology.astro';
         </div>
       </div>
 
-      <!-- High-Resolution Vector Architecture Topology Diagram (Rendered Native DOM for Maximum Retina Sharpness) -->
-      <div class="relative rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800/80 bg-zinc-950 p-2 sm:p-4 shadow-inner">
-        <ArchitectureTopology class="rounded-lg" />
+      <div class="border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 bg-[#0B0E12] p-2 sm:p-3 rounded-sm overflow-x-auto">
+        <ArchitectureTopology />
       </div>
 
-      <!-- Collapsible Technical ASCII Blueprint -->
-      <details class="group rounded-xl border border-zinc-200 dark:border-zinc-800/70 bg-zinc-50/60 dark:bg-zinc-950/60 text-xs font-mono">
-        <summary class="cursor-pointer px-4 py-2.5 text-zinc-600 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-emerald-400 font-medium flex items-center justify-between select-none">
+      <!-- Collapsible ASCII Blueprint -->
+      <details class="group border border-[#0E1116]/15 dark:border-[#F5F5F2]/15 rounded-sm bg-[#EFEEEA] dark:bg-[#151921] font-mono text-xs">
+        <summary class="cursor-pointer px-4 py-2.5 text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2] flex items-center justify-between select-none transition-colors">
           <span>View Raw ASCII Topology Schematic</span>
-          <span class="text-[10px] text-zinc-400 group-open:rotate-180 transition-transform">▼</span>
+          <span class="text-[10px] group-open:rotate-180 transition-transform">&#9660;</span>
         </summary>
-        <div class="overflow-x-auto p-4 pt-1 text-[11px] leading-relaxed text-zinc-600 dark:text-zinc-400 border-t border-zinc-200 dark:border-zinc-800/60">
+        <div class="overflow-x-auto p-4 pt-3 text-[11px] leading-relaxed text-[#0E1116]/85 dark:text-[#9CA3AF] border-t border-[#0E1116]/10 dark:border-[#F5F5F2]/10">
           <pre class="bg-transparent p-0 m-0 border-none">
 ┌───────────────────────────────────────┐        ┌───────────────────────────────────────┐
 │       Field Mobile Application        │        │      Dispatch &amp; Scheduling Engine     │
@@ -277,73 +251,71 @@ import ArchitectureTopology from './ArchitectureTopology.astro';
       </details>
     </div>
 
-    <!-- Architectural Contrast Matrix (Table) -->
-    <div class="card-surface rounded-2xl p-6 sm:p-8 border border-zinc-200 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-900/40 shadow-sm space-y-5">
-      <div class="flex items-center justify-between border-b border-zinc-200 dark:border-zinc-800/70 pb-3">
-        <div class="space-y-0.5">
-          <h3 class="text-base sm:text-lg font-bold text-zinc-900 dark:text-white">
-            Architecture Comparison: Standard Enterprise vs. Custom Velocity Engine
-          </h3>
-          <p class="text-xs text-zinc-600 dark:text-zinc-400">
-            Comparing standard out-of-the-box suites with a tailored, decoupled architecture.
-          </p>
-        </div>
+    <!-- Architecture Comparison Ledger -->
+    <div class="space-y-5">
+      <div class="space-y-1.5">
+        <h3 class="font-serif text-2xl sm:text-3xl text-[#0E1116] dark:text-[#F5F5F2]">
+          Architecture Comparison: Standard Enterprise vs. Custom Velocity Engine
+        </h3>
+        <p class="font-sans text-sm text-[#525864] dark:text-[#9CA3AF]">
+          Comparing standard out-of-the-box suites with a tailored, decoupled architecture.
+        </p>
       </div>
 
-      <div class="overflow-x-auto">
-        <table class="w-full text-xs text-left border-collapse">
+      <div class="overflow-x-auto border-y border-[#0E1116]/15 dark:border-[#F5F5F2]/15">
+        <table class="w-full text-left border-collapse">
           <thead>
-            <tr class="border-b border-zinc-200 dark:border-zinc-800 text-zinc-900 dark:text-zinc-200 font-mono uppercase text-[11px]">
-              <th class="py-3 px-4 font-semibold">Architectural Vector</th>
-              <th class="py-3 px-4 font-semibold text-zinc-500">Standard Suite (SSAM + MRS/RSH)</th>
-              <th class="py-3 px-4 font-semibold text-emerald-600 dark:text-emerald-400">Custom High-Velocity Engine</th>
+            <tr class="border-b border-[#0E1116]/15 dark:border-[#F5F5F2]/15 font-mono uppercase text-[11px] tracking-[0.1em]">
+              <th class="py-3 pr-6 font-medium text-[#525864] dark:text-[#9CA3AF]">Architectural Vector</th>
+              <th class="py-3 px-6 font-medium text-[#525864] dark:text-[#9CA3AF]">Standard Suite (SSAM + MRS/RSH)</th>
+              <th class="py-3 pl-6 font-medium text-[#047857] dark:text-[#34D399]">Custom High-Velocity Engine</th>
             </tr>
           </thead>
-          <tbody class="divide-y divide-zinc-200 dark:divide-zinc-800/60 font-mono text-[12px]">
+          <tbody class="divide-y divide-[#0E1116]/10 dark:divide-[#F5F5F2]/10 font-sans text-xs sm:text-[13px]">
             <tr>
-              <td class="py-3 px-4 font-semibold text-zinc-900 dark:text-zinc-100">Client Runtime Footprint</td>
-              <td class="py-3 px-4 text-zinc-600 dark:text-zinc-400">Heavy multi-engine MDK/Agentry runtime (80–150 MB binary)</td>
-              <td class="py-3 px-4 text-emerald-700 dark:text-emerald-300 font-semibold bg-emerald-500/5">Sub-25 MB lightweight optimized native/cross-platform binary</td>
+              <td class="py-3.5 pr-6 font-mono text-xs text-[#0E1116] dark:text-[#F5F5F2]">Client Runtime Footprint</td>
+              <td class="py-3.5 px-6 text-[#525864] dark:text-[#9CA3AF]">Heavy multi-engine MDK/Agentry runtime (80–150 MB binary)</td>
+              <td class="py-3.5 pl-6 text-[#0E1116] dark:text-[#F5F5F2] font-medium">Sub-25 MB lightweight optimized native/cross-platform binary</td>
             </tr>
             <tr>
-              <td class="py-3 px-4 font-semibold text-zinc-900 dark:text-zinc-100">Sync &amp; Write Latency</td>
-              <td class="py-3 px-4 text-zinc-600 dark:text-zinc-400">30–90 second blocking delta queues; heavy OData payload sets</td>
-              <td class="py-3 px-4 text-emerald-700 dark:text-emerald-300 font-semibold bg-emerald-500/5">&lt; 100ms local commit; non-blocking background delta sync</td>
+              <td class="py-3.5 pr-6 font-mono text-xs text-[#0E1116] dark:text-[#F5F5F2]">Sync &amp; Write Latency</td>
+              <td class="py-3.5 px-6 text-[#525864] dark:text-[#9CA3AF]">30–90 second blocking delta queues; heavy OData payload sets</td>
+              <td class="py-3.5 pl-6 text-[#0E1116] dark:text-[#F5F5F2] font-medium">&lt; 100ms local commit; non-blocking background delta sync</td>
             </tr>
             <tr>
-              <td class="py-3 px-4 font-semibold text-zinc-900 dark:text-zinc-100">Scheduling Board Agility</td>
-              <td class="py-3 px-4 text-zinc-600 dark:text-zinc-400">Complex SAP GUI / Fiori launchpad with high load times</td>
-              <td class="py-3 px-4 text-emerald-700 dark:text-emerald-300 font-semibold bg-emerald-500/5">Reactive web Gantt board with instant drag-and-drop &amp; live field updates</td>
+              <td class="py-3.5 pr-6 font-mono text-xs text-[#0E1116] dark:text-[#F5F5F2]">Scheduling Board Agility</td>
+              <td class="py-3.5 px-6 text-[#525864] dark:text-[#9CA3AF]">Complex SAP GUI / Fiori launchpad with high load times</td>
+              <td class="py-3.5 pl-6 text-[#0E1116] dark:text-[#F5F5F2] font-medium">Reactive web Gantt board with instant drag-and-drop &amp; live field updates</td>
             </tr>
             <tr>
-              <td class="py-3 px-4 font-semibold text-zinc-900 dark:text-zinc-100">Clean Core Compliance</td>
-              <td class="py-3 px-4 text-zinc-600 dark:text-zinc-400">Tightly coupled to standard MAIF add-ons &amp; BTP Mobile Services</td>
-              <td class="py-3 px-4 text-emerald-700 dark:text-emerald-300 font-semibold bg-emerald-500/5">100% decoupled via standard BAPIs/OData; zero core ERP modifications</td>
+              <td class="py-3.5 pr-6 font-mono text-xs text-[#0E1116] dark:text-[#F5F5F2]">Clean Core Compliance</td>
+              <td class="py-3.5 px-6 text-[#525864] dark:text-[#9CA3AF]">Tightly coupled to standard MAIF add-ons &amp; BTP Mobile Services</td>
+              <td class="py-3.5 pl-6 text-[#0E1116] dark:text-[#F5F5F2] font-medium">100% decoupled via standard BAPIs/OData; zero core ERP modifications</td>
             </tr>
             <tr>
-              <td class="py-3 px-4 font-semibold text-zinc-900 dark:text-zinc-100">Licensing &amp; Seat Footprint</td>
-              <td class="py-3 px-4 text-zinc-600 dark:text-zinc-400">High named-user licensing overhead for non-desk utility crews</td>
-              <td class="py-3 px-4 text-emerald-700 dark:text-emerald-300 font-semibold bg-emerald-500/5">Flexible seat scaling for broad field workforce &amp; subcontractors</td>
+              <td class="py-3.5 pr-6 font-mono text-xs text-[#0E1116] dark:text-[#F5F5F2]">Licensing &amp; Seat Footprint</td>
+              <td class="py-3.5 px-6 text-[#525864] dark:text-[#9CA3AF]">High named-user licensing overhead for non-desk utility crews</td>
+              <td class="py-3.5 pl-6 text-[#0E1116] dark:text-[#F5F5F2] font-medium">Flexible seat scaling for broad field workforce &amp; subcontractors</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <!-- Action CTAs -->
-      <div class="pt-4 border-t border-zinc-200 dark:border-zinc-800/60 flex flex-wrap items-center justify-between gap-4">
-        <a 
+      <!-- Action Row -->
+      <div class="pt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <a
           href="/blog/custom-s4hana-field-mobility-and-scheduling/"
           data-astro-prefetch="hover"
-          class="inline-flex items-center gap-2 text-xs font-semibold font-mono text-emerald-600 dark:text-emerald-400 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors"
+          class="inline-flex items-center gap-2 font-mono text-xs text-[#047857] dark:text-[#34D399] hover:opacity-75 transition-opacity"
         >
-          <BookOpen class="w-4 h-4" />
-          <span>Read the Deep-Dive Architecture Article (Code, Schemas &amp; Trade-offs) →</span>
+          <BookOpen class="w-4 h-4 shrink-0" />
+          <span>Read the Deep-Dive Architecture Article (Code, Schemas &amp; Trade-offs) &rarr;</span>
         </a>
 
-        <a 
-          href="/contact" 
-          data-astro-prefetch="hover" 
-          class="btn-primary text-xs"
+        <a
+          href="/contact"
+          data-astro-prefetch="hover"
+          class="inline-flex items-center justify-center gap-2 rounded-sm bg-[#047857] text-[#F7F7F4] dark:bg-[#34D399] dark:text-[#0E1116] px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-[0.08em] hover:opacity-90 transition-opacity"
         >
           <span>Schedule Technical Walkthrough</span>
           <ArrowRight class="w-3.5 h-3.5" />

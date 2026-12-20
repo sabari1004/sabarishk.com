@@ -1,5 +1,5 @@
 ---
-import { Menu, X, ArrowUpRight, Linkedin, Sun, Moon } from './icons';
+import { Cpu, BookOpen, MessageSquare, Sun, Moon } from './icons';
 
 interface Props {
   currentPath?: string;
@@ -7,15 +7,14 @@ interface Props {
 
 const { currentPath = Astro.url.pathname } = Astro.props;
 
-// Normalize path for matching active links
-const normalizedPath = currentPath.endsWith('/') && currentPath.length > 1 
-  ? currentPath.slice(0, -1) 
+const normalizedPath = currentPath.endsWith('/') && currentPath.length > 1
+  ? currentPath.slice(0, -1)
   : currentPath;
 
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/capabilities', label: 'Capabilities' },
-  { href: '/blog', label: 'Blog' },
+  { href: '/blog', label: 'Writing' },
   { href: '/contact', label: 'Contact' },
 ];
 
@@ -25,168 +24,156 @@ const isActive = (href: string) => {
 };
 ---
 
-<header id="site-header" class="sticky top-0 z-50 w-full backdrop-blur-xl bg-white/80 dark:bg-zinc-950/80 border-b border-zinc-200/80 dark:border-zinc-800/80 transition-colors" style="view-transition-name: site-header;">
-  <div class="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6">
-    <!-- Brand Monogram & Title -->
-    <a href="/" data-astro-prefetch="hover" class="group flex items-center gap-3 transition-transform focus:outline-none">
-      <div class="relative flex h-9 w-9 items-center justify-center rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-300/80 dark:border-zinc-700/80 shadow-inner group-hover:border-emerald-500/60 group-hover:shadow-[0_0_12px_rgba(16,185,129,0.3)] transition-all">
-        <span class="font-mono text-xs font-bold tracking-tight text-emerald-600 dark:text-emerald-400 group-hover:text-emerald-500 dark:group-hover:text-emerald-300">SK</span>
-        <div class="absolute -bottom-0.5 -right-0.5 h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></div>
-      </div>
-      <div class="flex flex-col">
-        <span class="text-sm font-semibold tracking-tight text-zinc-900 dark:text-zinc-100 group-hover:text-emerald-600 dark:group-hover:text-white transition-colors">
-          Sabarish Kamaraju
-        </span>
-        <span class="text-[11px] font-mono text-zinc-500 dark:text-zinc-400 tracking-wide">
-          Enterprise Solutions Architect
-        </span>
-      </div>
+<header
+  id="site-header"
+  class="sticky top-0 z-50 w-full h-16 bg-[#F7F7F4]/95 dark:bg-[#0E1116]/95 backdrop-blur-sm border-b border-[rgba(14,17,22,0.12)] dark:border-[rgba(245,245,242,0.14)] transition-colors"
+  style="view-transition-name: site-header;"
+>
+  <div class="container mx-auto h-full flex items-center justify-between px-4 sm:px-6">
+    <!-- Refined Editorial Wordmark -->
+    <a
+      href="/"
+      data-astro-prefetch="hover"
+      class="font-mono text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-[#0E1116] dark:text-[#F5F5F2] hover:text-[#047857] dark:hover:text-[#34D399] transition-colors whitespace-nowrap focus:outline-none"
+    >
+      Sabarish Kamaraju
     </a>
 
     <!-- Desktop Navigation -->
-    <nav class="hidden md:flex items-center gap-1.5 rounded-full bg-zinc-100/90 dark:bg-zinc-900/70 p-1.5 border border-zinc-200/80 dark:border-zinc-800/80 backdrop-blur-md">
+    <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
       {navLinks.map((link) => {
         const active = isActive(link.href);
         return (
           <a
             href={link.href}
             data-astro-prefetch="hover"
+            aria-current={active ? 'page' : undefined}
             class:list={[
-              'relative px-3.5 py-1.5 text-xs font-medium rounded-full transition-all duration-150 focus:outline-none',
+              'relative py-1 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors focus:outline-none',
               active
-                ? 'bg-white dark:bg-zinc-800/90 text-zinc-900 dark:text-white font-semibold border border-zinc-200 dark:border-zinc-700/80 shadow-sm'
-                : 'text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-200 hover:bg-zinc-200/60 dark:hover:bg-zinc-800/40'
+                ? 'text-[#0E1116] dark:text-[#F5F5F2] font-medium'
+                : 'text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2]',
             ]}
           >
             {link.label}
             {active && (
-              <span class="absolute bottom-0 left-1/2 -translate-x-1/2 w-3 h-0.5 bg-emerald-500 dark:bg-emerald-400 rounded-full" />
+              <span class="absolute left-0 right-0 -bottom-0.5 h-[1px] bg-[#047857] dark:bg-[#34D399]" />
             )}
           </a>
         );
       })}
-    </nav>
 
-    <!-- Desktop Actions / Social & Contact CTA -->
-    <div class="hidden md:flex items-center gap-2">
-      <div class="flex items-center gap-2 px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/50 text-[11px] font-mono text-emerald-700 dark:text-emerald-400 mr-1">
-        <span class="h-1.5 w-1.5 rounded-full bg-emerald-500 dark:bg-emerald-400 animate-ping"></span>
-        <span>Advising Utilities</span>
-      </div>
-
-      <!-- Theme Toggle Button (System/Light/Dark) -->
+      <!-- Subtle Theme Toggle -->
       <button
         id="theme-toggle"
         type="button"
-        aria-label="Toggle theme mode"
+        aria-label="Toggle color theme"
         title="Toggle color theme"
-        class="p-2 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700/80 text-zinc-600 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-emerald-400 hover:border-emerald-500/50 transition-all focus:outline-none"
+        class="flex h-8 w-8 items-center justify-center rounded-sm border border-[rgba(14,17,22,0.12)] dark:border-[rgba(245,245,242,0.14)] text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2] hover:border-[rgba(14,17,22,0.3)] dark:hover:border-[rgba(245,245,242,0.35)] transition-colors focus:outline-none"
       >
-        <Sun class="w-4 h-4 hidden dark:block text-amber-400" />
-        <Moon class="w-4 h-4 block dark:hidden text-zinc-700" />
+        <Sun class="w-3.5 h-3.5 hidden dark:block" />
+        <Moon class="w-3.5 h-3.5 block dark:hidden" />
       </button>
+    </nav>
 
-      <!-- Verified LinkedIn Button with Hover Glow -->
-      <a
-        href="https://www.linkedin.com/in/sabarish-k-6b979918/"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="LinkedIn Profile"
-        class="p-2 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-700/80 text-zinc-600 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-emerald-400 hover:border-emerald-500/50 hover:shadow-[0_0_12px_rgba(16,185,129,0.2)] transition-all focus:outline-none"
-        title="LinkedIn Profile"
-      >
-        <Linkedin class="w-4 h-4" />
-      </a>
-
-    </div>
-
-    <!-- Mobile Controls: Theme + Hamburger -->
-    <div class="flex md:hidden items-center gap-2">
+    <!-- Mobile Top Bar Action: Theme Toggle Only -->
+    <div class="flex md:hidden items-center">
       <button
         id="mobile-theme-toggle-top"
         type="button"
-        aria-label="Toggle theme mode"
-        class="p-2 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-400 focus:outline-none"
+        aria-label="Toggle color theme"
+        title="Toggle color theme"
+        class="flex h-8 w-8 items-center justify-center rounded-sm border border-[rgba(14,17,22,0.12)] dark:border-[rgba(245,245,242,0.14)] text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2] transition-colors focus:outline-none"
       >
-        <Sun class="w-4 h-4 hidden dark:block text-amber-400" />
-        <Moon class="w-4 h-4 block dark:hidden text-zinc-700" />
+        <Sun class="w-3.5 h-3.5 hidden dark:block" />
+        <Moon class="w-3.5 h-3.5 block dark:hidden" />
       </button>
-
-      <!-- Mobile Hamburger Toggle -->
-      <button
-        id="mobile-nav-toggle"
-        type="button"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-        class="p-2 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white focus:outline-none"
-      >
-        <Menu id="menu-icon-open" class="w-5 h-5 block" />
-        <X id="menu-icon-close" class="w-5 h-5 hidden" />
-      </button>
-    </div>
-  </div>
-
-  <!-- Mobile Drawer Overlay -->
-  <div
-    id="mobile-nav-drawer"
-    class="fixed inset-x-0 top-16 z-40 hidden border-b border-zinc-200 dark:border-zinc-800 bg-white/95 dark:bg-zinc-950/95 backdrop-blur-2xl px-6 py-6 transition-all duration-300 md:hidden shadow-xl"
-  >
-    <div class="flex flex-col space-y-3">
-      <div class="flex items-center justify-between pb-3 border-b border-zinc-200 dark:border-zinc-800/80">
-        <span class="text-xs font-mono uppercase tracking-widest text-zinc-500">Navigation</span>
-        <div class="flex items-center gap-1.5 text-[11px] font-mono text-emerald-600 dark:text-emerald-400">
-          <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
-          <span>Advising Utilities</span>
-        </div>
-      </div>
-      {navLinks.map((link) => {
-        const active = isActive(link.href);
-        return (
-          <a
-            href={link.href}
-            data-astro-prefetch="hover"
-            class:list={[
-              'flex items-center justify-between py-2 px-3 rounded-lg text-sm font-medium transition-colors',
-              active
-                ? 'bg-zinc-100 dark:bg-zinc-900 text-emerald-700 dark:text-emerald-400 font-semibold border border-zinc-200 dark:border-zinc-800'
-                : 'text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100/80 dark:hover:bg-zinc-900/60 hover:text-zinc-900 dark:hover:text-white'
-            ]}
-          >
-            <span>{link.label}</span>
-            {active && <span class="h-1.5 w-1.5 rounded-full bg-emerald-500 dark:bg-emerald-400"></span>}
-          </a>
-        );
-      })}
-      
-      <!-- Mobile Social Channels -->
-      <div class="pt-3 border-t border-zinc-200 dark:border-zinc-800/80 flex items-center justify-between">
-        <span class="text-xs font-mono text-zinc-500 dark:text-zinc-400">Profiles:</span>
-        <div class="flex items-center gap-3">
-          <a
-            href="https://www.linkedin.com/in/sabarish-k-6b979918/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="flex items-center gap-1.5 text-xs text-zinc-700 dark:text-zinc-300 hover:text-emerald-600 dark:hover:text-emerald-400"
-          >
-            <Linkedin class="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-            <span>LinkedIn</span>
-          </a>
-        </div>
-      </div>
-
-      <div class="pt-2 flex flex-col gap-2">
-        <a
-          href="/contact"
-          data-astro-prefetch="hover"
-          class="flex items-center justify-center gap-2 w-full py-2.5 text-xs font-semibold rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white shadow-md transition-all"
-        >
-          <span>Schedule Architecture Consultation</span>
-          <ArrowUpRight class="w-4 h-4" />
-        </a>
-      </div>
     </div>
   </div>
 </header>
+
+<!-- Mobile Sticky Bottom Tab Bar -->
+<nav
+  aria-label="Mobile Navigation"
+  class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-[#F7F7F4]/95 dark:bg-[#0E1116]/95 backdrop-blur-sm border-t border-[rgba(14,17,22,0.12)] dark:border-[rgba(245,245,242,0.14)] pb-[env(safe-area-inset-bottom)]"
+>
+  <div class="grid grid-cols-4 h-16">
+    <a
+      href="/"
+      data-astro-prefetch="hover"
+      aria-current={isActive('/') ? 'page' : undefined}
+      class:list={[
+        'relative flex flex-col items-center justify-center gap-1 font-mono text-[10px] uppercase tracking-[0.08em] transition-colors',
+        isActive('/')
+          ? 'text-[#047857] dark:text-[#34D399] font-medium'
+          : 'text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2]',
+      ]}
+    >
+      {isActive('/') && (
+        <span class="absolute top-0 inset-x-5 h-[1.5px] bg-[#047857] dark:bg-[#34D399]" />
+      )}
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M3 10.5 12 3l9 7.5" />
+        <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+      </svg>
+      <span>Home</span>
+    </a>
+
+    <a
+      href="/capabilities"
+      data-astro-prefetch="hover"
+      aria-current={isActive('/capabilities') ? 'page' : undefined}
+      class:list={[
+        'relative flex flex-col items-center justify-center gap-1 font-mono text-[10px] uppercase tracking-[0.08em] transition-colors',
+        isActive('/capabilities')
+          ? 'text-[#047857] dark:text-[#34D399] font-medium'
+          : 'text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2]',
+      ]}
+    >
+      {isActive('/capabilities') && (
+        <span class="absolute top-0 inset-x-5 h-[1.5px] bg-[#047857] dark:bg-[#34D399]" />
+      )}
+      <Cpu class="w-4 h-4" />
+      <span>Capabilities</span>
+    </a>
+
+    <a
+      href="/blog"
+      data-astro-prefetch="hover"
+      aria-current={isActive('/blog') ? 'page' : undefined}
+      class:list={[
+        'relative flex flex-col items-center justify-center gap-1 font-mono text-[10px] uppercase tracking-[0.08em] transition-colors',
+        isActive('/blog')
+          ? 'text-[#047857] dark:text-[#34D399] font-medium'
+          : 'text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2]',
+      ]}
+    >
+      {isActive('/blog') && (
+        <span class="absolute top-0 inset-x-5 h-[1.5px] bg-[#047857] dark:bg-[#34D399]" />
+      )}
+      <BookOpen class="w-4 h-4" />
+      <span>Writing</span>
+    </a>
+
+    <a
+      href="/contact"
+      data-astro-prefetch="hover"
+      aria-current={isActive('/contact') ? 'page' : undefined}
+      class:list={[
+        'relative flex flex-col items-center justify-center gap-1 font-mono text-[10px] uppercase tracking-[0.08em] transition-colors',
+        isActive('/contact')
+          ? 'text-[#047857] dark:text-[#34D399] font-medium'
+          : 'text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2]',
+      ]}
+    >
+      {isActive('/contact') && (
+        <span class="absolute top-0 inset-x-5 h-[1.5px] bg-[#047857] dark:bg-[#34D399]" />
+      )}
+      <MessageSquare class="w-4 h-4" />
+      <span>Contact</span>
+    </a>
+  </div>
+</nav>
 
 <script>
   function setupThemeToggle() {
@@ -211,41 +198,5 @@ const isActive = (href: string) => {
     if (mobileToggle) mobileToggle.onclick = handleToggle;
   }
 
-  function setupMobileNav() {
-    const toggle = document.getElementById('mobile-nav-toggle');
-    const drawer = document.getElementById('mobile-nav-drawer');
-    const openIcon = document.getElementById('menu-icon-open');
-    const closeIcon = document.getElementById('menu-icon-close');
-
-    if (!toggle || !drawer) return;
-
-    toggle.onclick = () => {
-      const isExpanded = toggle.getAttribute('aria-expanded') === 'true';
-      toggle.setAttribute('aria-expanded', (!isExpanded).toString());
-      drawer.classList.toggle('hidden');
-      if (openIcon && closeIcon) {
-        openIcon.classList.toggle('hidden');
-        closeIcon.classList.toggle('hidden');
-      }
-    };
-
-    // Close on link click
-    const drawerLinks = drawer.querySelectorAll('a');
-    drawerLinks.forEach((link) => {
-      link.onclick = () => {
-        drawer.classList.add('hidden');
-        toggle.setAttribute('aria-expanded', 'false');
-        if (openIcon && closeIcon) {
-          openIcon.classList.remove('hidden');
-          closeIcon.classList.add('hidden');
-        }
-      };
-    });
-  }
-
-  // Idempotent page-load execution
-  document.addEventListener('astro:page-load', () => {
-    setupMobileNav();
-    setupThemeToggle();
-  });
+  document.addEventListener('astro:page-load', setupThemeToggle);
 </script>

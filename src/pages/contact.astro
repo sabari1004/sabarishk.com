@@ -1,15 +1,14 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { 
-  Send, 
-  Clock, 
-  CheckCircle2, 
-  AlertCircle, 
-  ShieldCheck, 
-  MessageSquare, 
-  Linkedin, 
-  Award, 
-  ExternalLink 
+import {
+  Send,
+  Clock,
+  CheckCircle2,
+  AlertCircle,
+  ShieldCheck,
+  Linkedin,
+  Award,
+  ExternalLink
 } from '../components/icons';
 
 const googleScriptUrl = import.meta.env.PUBLIC_GOOGLE_SCRIPT_URL || 'https://script.google.com/macros/s/AKfycbyy_NHOGlHftSZEnKYdUxN--NV92JdMNFN8-6w9J36kDp1AJSgs_kPE0GwhEKWavkPO/exec';
@@ -19,73 +18,79 @@ const googleScriptUrl = import.meta.env.PUBLIC_GOOGLE_SCRIPT_URL || 'https://scr
   title="Consulting & Architectural Advisory | Sabarish Kamaraju"
   description="Available for strategic guidance on SAP Service & Asset Manager (SSAM) implementations, S/4HANA mobility migrations, MDK custom development, and utility field architecture."
 >
-  <!-- Page Header -->
-  <section class="pt-16 pb-12 md:pt-20 md:pb-16 border-b border-zinc-200 dark:border-zinc-800/80 bg-zinc-100/70 dark:bg-zinc-950/70 relative transition-colors">
-    <div class="container mx-auto px-4 sm:px-6">
+  <!-- Theme-aware Editorial Header Band -->
+  <section class="bg-[#EFEEEA] dark:bg-[#0E1116] text-[#0E1116] dark:text-[#F5F5F2] border-b border-[rgba(14,17,22,0.12)] dark:border-[rgba(245,245,242,0.14)] pt-10 pb-10 md:pt-14 md:pb-12 transition-colors">
+    <div class="container mx-auto px-5 sm:px-8 max-w-6xl">
       <div class="max-w-3xl space-y-4">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800/40 text-xs font-mono text-emerald-800 dark:text-emerald-400">
-          <MessageSquare class="w-3.5 h-3.5" />
-          <span>Direct Advisory Channel</span>
-        </div>
-        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-zinc-900 dark:text-white">
+        <p class="font-mono text-[11px] uppercase tracking-[0.2em] text-[#047857] dark:text-[#34D399]">
+          Direct Advisory Channel
+        </p>
+        <h1 class="font-serif font-normal text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.08] text-[#0E1116] dark:text-[#F5F5F2]">
           Consulting &amp; Architectural Advisory
         </h1>
-        <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-300 leading-relaxed font-normal">
+        <p class="font-sans text-base sm:text-lg text-[#525864] dark:text-[#9CA3AF] leading-relaxed font-normal max-w-2xl">
           Available for strategic guidance on SAP Service &amp; Asset Manager (SSAM) implementations, S/4HANA mobility migrations, MDK custom development, and utility field architecture.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- Form and Info Grid -->
-  <section class="py-16 flex-grow">
-    <div class="container mx-auto px-4 sm:px-6">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-6xl mx-auto">
+  <!-- Hairline 2-Column Editorial Split -->
+  <section class="bg-[#F7F7F4] dark:bg-[#0E1116] flex-grow py-10 md:py-14 transition-colors">
+    <div class="container mx-auto px-5 sm:px-8 max-w-6xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
         <!-- Contact Form (7 cols) -->
         <div class="lg:col-span-7">
-          <div class="card-surface rounded-2xl p-6 sm:p-10 border border-zinc-200 dark:border-zinc-800/90 bg-white/80 dark:bg-zinc-900/40 backdrop-blur-xl relative shadow-sm">
+          <div class="border border-[rgba(14,17,22,0.14)] dark:border-[rgba(245,245,242,0.14)] bg-white dark:bg-[#151921] rounded-sm p-6 sm:p-10">
             <!-- Form Header -->
-            <div class="mb-6 space-y-1">
-              <h2 class="text-xl font-bold text-zinc-900 dark:text-white">Direct Advisory Dispatch</h2>
-              <p class="text-xs text-zinc-600 dark:text-zinc-400">
+            <div class="pb-6 mb-8 border-b border-[rgba(14,17,22,0.12)] dark:border-[rgba(245,245,242,0.12)] space-y-1.5">
+              <p class="font-mono text-[10px] uppercase tracking-[0.18em] text-[#047857] dark:text-[#34D399]">
+                Inquiry Form
+              </p>
+              <h2 class="font-serif font-normal text-3xl text-[#0E1116] dark:text-[#F5F5F2]">
+                Direct Advisory Dispatch
+              </h2>
+              <p class="font-sans text-xs sm:text-sm text-[#525864] dark:text-[#9CA3AF]">
                 Inquiries are reviewed personally and responded to within 24 business hours. No marketing automation, zero spam.
               </p>
             </div>
 
             <!-- Success State Panel (Hidden by default) -->
-            <div id="form-success" class="hidden py-8 px-6 rounded-xl bg-emerald-100/60 dark:bg-emerald-950/30 border border-emerald-300 dark:border-emerald-500/40 text-center space-y-4 animate-fade-in">
-              <div class="inline-flex h-12 w-12 items-center justify-center rounded-full bg-emerald-200 dark:bg-emerald-900/60 border border-emerald-400 dark:border-emerald-500/60 text-emerald-800 dark:text-emerald-400">
-                <CheckCircle2 class="w-6 h-6" />
+            <div id="form-success" class="hidden py-10 px-6 rounded-sm bg-[#EFEEEA] dark:bg-[#0E1116] border border-[#047857]/40 dark:border-[#34D399]/40 text-center space-y-4">
+              <div class="inline-flex h-11 w-11 items-center justify-center rounded-sm border border-[#047857]/50 dark:border-[#34D399]/50 text-[#047857] dark:text-[#34D399]">
+                <CheckCircle2 class="w-5 h-5" />
               </div>
-              <h3 class="text-lg font-bold text-zinc-900 dark:text-white">Transmission Confirmed</h3>
-              <p class="text-xs text-zinc-700 dark:text-zinc-300 max-w-md mx-auto leading-relaxed">
+              <h3 class="font-serif text-2xl font-normal text-[#0E1116] dark:text-[#F5F5F2]">
+                Transmission Confirmed
+              </h3>
+              <p class="font-sans text-xs sm:text-sm text-[#525864] dark:text-[#9CA3AF] max-w-md mx-auto leading-relaxed">
                 Thank you for reaching out. Your advisory inquiry has been securely received. I will review your requirements and respond via your provided work email promptly.
               </p>
               <button
                 id="reset-form-btn"
                 type="button"
-                class="btn-secondary text-xs px-4 py-2"
+                class="px-5 py-2 rounded-sm font-mono text-[11px] uppercase tracking-wider border border-[rgba(14,17,22,0.2)] dark:border-[rgba(245,245,242,0.2)] text-[#0E1116] dark:text-[#F5F5F2] hover:border-[#047857] dark:hover:border-[#34D399] transition-colors"
               >
                 Send Another Dispatch
               </button>
             </div>
 
             <!-- Error Toast Banner (Hidden by default) -->
-            <div id="form-error" class="hidden mb-6 p-4 rounded-xl bg-rose-100 dark:bg-rose-950/40 border border-rose-300 dark:border-rose-800/60 text-rose-800 dark:text-rose-300 text-xs flex items-center gap-3">
-              <AlertCircle class="w-4 h-4 shrink-0 text-rose-500 dark:text-rose-400" />
+            <div id="form-error" class="hidden mb-6 p-4 rounded-sm bg-[#EFEEEA] dark:bg-[#0E1116] border border-rose-500/50 text-rose-700 dark:text-rose-400 text-xs font-sans flex items-center gap-3">
+              <AlertCircle class="w-4 h-4 shrink-0" />
               <span id="error-message">Unable to dispatch your message. Please verify your connection or connect directly via LinkedIn.</span>
             </div>
 
             <!-- Accessible HTML Form -->
-            <form id="contact-form" class="space-y-5" data-endpoint={googleScriptUrl}>
+            <form id="contact-form" class="space-y-6" data-endpoint={googleScriptUrl}>
               <!-- Honeypot anti-spam field -->
               <input type="checkbox" name="botcheck" class="hidden" style="display: none;" />
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <!-- Name Field -->
-                <div class="space-y-1.5">
-                  <label for="name" class="block text-xs font-mono text-zinc-700 dark:text-zinc-300">
-                    Your Name <span class="text-emerald-500 dark:text-emerald-400">*</span>
+                <div class="space-y-2">
+                  <label for="name" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#525864] dark:text-[#9CA3AF]">
+                    Your Name <span class="text-[#047857] dark:text-[#34D399]">*</span>
                   </label>
                   <input
                     type="text"
@@ -93,14 +98,14 @@ const googleScriptUrl = import.meta.env.PUBLIC_GOOGLE_SCRIPT_URL || 'https://scr
                     name="name"
                     required
                     placeholder="e.g., Sarah Jenkins"
-                    class="w-full px-3.5 py-2.5 text-xs rounded-xl bg-white dark:bg-zinc-950 border border-zinc-300 dark:border-zinc-800 text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/40 transition-colors"
+                    class="w-full px-3.5 py-2.5 text-sm font-sans rounded-sm bg-[#F7F7F4] dark:bg-[#0E1116] border border-[rgba(14,17,22,0.18)] dark:border-[rgba(245,245,242,0.18)] text-[#0E1116] dark:text-[#F5F5F2] placeholder-[#525864]/60 dark:placeholder-[#9CA3AF]/50 focus:outline-none focus:border-[#047857] dark:focus:border-[#34D399] transition-colors"
                   />
                 </div>
 
                 <!-- Organization Field -->
-                <div class="space-y-1.5">
-                  <label for="organization" class="block text-xs font-mono text-zinc-700 dark:text-zinc-300">
-                    Organization / Enterprise <span class="text-emerald-500 dark:text-emerald-400">*</span>
+                <div class="space-y-2">
+                  <label for="organization" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#525864] dark:text-[#9CA3AF]">
+                    Organization / Enterprise <span class="text-[#047857] dark:text-[#34D399]">*</span>
                   </label>
                   <input
                     type="text"
@@ -108,16 +113,16 @@ const googleScriptUrl = import.meta.env.PUBLIC_GOOGLE_SCRIPT_URL || 'https://scr
                     name="organization"
                     required
                     placeholder="e.g., California Electric Utility / Energy Enterprise"
-                    class="w-full px-3.5 py-2.5 text-xs rounded-xl bg-white dark:bg-zinc-950 border border-zinc-300 dark:border-zinc-800 text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/40 transition-colors"
+                    class="w-full px-3.5 py-2.5 text-sm font-sans rounded-sm bg-[#F7F7F4] dark:bg-[#0E1116] border border-[rgba(14,17,22,0.18)] dark:border-[rgba(245,245,242,0.18)] text-[#0E1116] dark:text-[#F5F5F2] placeholder-[#525864]/60 dark:placeholder-[#9CA3AF]/50 focus:outline-none focus:border-[#047857] dark:focus:border-[#34D399] transition-colors"
                   />
                 </div>
               </div>
 
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <!-- Work Email Field -->
-                <div class="space-y-1.5">
-                  <label for="email" class="block text-xs font-mono text-zinc-700 dark:text-zinc-300">
-                    Work Email <span class="text-emerald-500 dark:text-emerald-400">*</span>
+                <div class="space-y-2">
+                  <label for="email" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#525864] dark:text-[#9CA3AF]">
+                    Work Email <span class="text-[#047857] dark:text-[#34D399]">*</span>
                   </label>
                   <input
                     type="email"
@@ -125,20 +130,20 @@ const googleScriptUrl = import.meta.env.PUBLIC_GOOGLE_SCRIPT_URL || 'https://scr
                     name="email"
                     required
                     placeholder="s.jenkins@utility.com"
-                    class="w-full px-3.5 py-2.5 text-xs rounded-xl bg-white dark:bg-zinc-950 border border-zinc-300 dark:border-zinc-800 text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/40 transition-colors"
+                    class="w-full px-3.5 py-2.5 text-sm font-sans rounded-sm bg-[#F7F7F4] dark:bg-[#0E1116] border border-[rgba(14,17,22,0.18)] dark:border-[rgba(245,245,242,0.18)] text-[#0E1116] dark:text-[#F5F5F2] placeholder-[#525864]/60 dark:placeholder-[#9CA3AF]/50 focus:outline-none focus:border-[#047857] dark:focus:border-[#34D399] transition-colors"
                   />
                 </div>
 
                 <!-- Inquiry Type Dropdown -->
-                <div class="space-y-1.5">
-                  <label for="inquiryType" class="block text-xs font-mono text-zinc-700 dark:text-zinc-300">
-                    Inquiry Type <span class="text-emerald-500 dark:text-emerald-400">*</span>
+                <div class="space-y-2">
+                  <label for="inquiryType" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#525864] dark:text-[#9CA3AF]">
+                    Inquiry Type <span class="text-[#047857] dark:text-[#34D399]">*</span>
                   </label>
                   <select
                     id="inquiryType"
                     name="inquiryType"
                     required
-                    class="w-full px-3.5 py-2.5 text-xs rounded-xl bg-white dark:bg-zinc-950 border border-zinc-300 dark:border-zinc-800 text-zinc-900 dark:text-zinc-100 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/40 transition-colors"
+                    class="w-full px-3.5 py-2.5 text-sm font-sans rounded-sm bg-[#F7F7F4] dark:bg-[#0E1116] border border-[rgba(14,17,22,0.18)] dark:border-[rgba(245,245,242,0.18)] text-[#0E1116] dark:text-[#F5F5F2] focus:outline-none focus:border-[#047857] dark:focus:border-[#34D399] transition-colors"
                   >
                     <option value="SSAM Upgrade / Implementation">SSAM Upgrade / Implementation</option>
                     <option value="Legacy Agentry Migration">Legacy Agentry Migration</option>
@@ -149,9 +154,9 @@ const googleScriptUrl = import.meta.env.PUBLIC_GOOGLE_SCRIPT_URL || 'https://scr
               </div>
 
               <!-- Message Field -->
-              <div class="space-y-1.5">
-                <label for="message" class="block text-xs font-mono text-zinc-700 dark:text-zinc-300">
-                  Requirements &amp; Scope Overview <span class="text-emerald-500 dark:text-emerald-400">*</span>
+              <div class="space-y-2">
+                <label for="message" class="block font-mono text-[11px] uppercase tracking-[0.14em] text-[#525864] dark:text-[#9CA3AF]">
+                  Requirements &amp; Scope Overview <span class="text-[#047857] dark:text-[#34D399]">*</span>
                 </label>
                 <textarea
                   id="message"
@@ -159,146 +164,158 @@ const googleScriptUrl = import.meta.env.PUBLIC_GOOGLE_SCRIPT_URL || 'https://scr
                   rows="5"
                   required
                   placeholder="Outline your current system landscape (e.g. SSAM version, S/4HANA release, Syclo Work Manager version, field crew scale, or timeline)..."
-                  class="w-full px-3.5 py-2.5 text-xs rounded-xl bg-white dark:bg-zinc-950 border border-zinc-300 dark:border-zinc-800 text-zinc-900 dark:text-zinc-100 placeholder-zinc-400 dark:placeholder-zinc-600 focus:outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500/40 transition-colors resize-y min-h-[120px]"
+                  class="w-full px-3.5 py-2.5 text-sm font-sans rounded-sm bg-[#F7F7F4] dark:bg-[#0E1116] border border-[rgba(14,17,22,0.18)] dark:border-[rgba(245,245,242,0.18)] text-[#0E1116] dark:text-[#F5F5F2] placeholder-[#525864]/60 dark:placeholder-[#9CA3AF]/50 focus:outline-none focus:border-[#047857] dark:focus:border-[#34D399] transition-colors resize-y min-h-[130px]"
                 ></textarea>
               </div>
 
-              <!-- Submit Button -->
+              <!-- Flat Refined Emerald Submit Button -->
               <div class="pt-2">
                 <button
                   type="submit"
                   id="submit-btn"
-                  class="btn-primary w-full py-3 text-xs font-semibold tracking-wide"
+                  class="w-full py-3.5 px-6 rounded-sm font-mono text-xs uppercase tracking-[0.14em] font-medium bg-[#047857] hover:bg-[#065F46] dark:bg-[#34D399] dark:hover:bg-[#10B981] text-white dark:text-[#0E1116] transition-colors flex items-center justify-center gap-2 disabled:opacity-60"
                 >
-                  <Send class="w-4 h-4" />
+                  <Send class="w-3.5 h-3.5" />
                   <span id="btn-text">Transmit Advisory Inquiry</span>
                 </button>
               </div>
 
-              <div class="text-[11px] font-mono text-zinc-500 text-center">
+              <p class="font-mono text-[10px] uppercase tracking-[0.12em] text-[#525864] dark:text-[#9CA3AF] text-center">
                 Protected by asynchronous client transport. Zero marketing tracking collected.
-              </div>
+              </p>
             </form>
           </div>
         </div>
 
-        <!-- Sidebar / Advisory Metadata (5 cols) -->
-        <div class="lg:col-span-5 space-y-6">
-          <!-- Quick Connect Card -->
-          <div class="card-surface rounded-xl p-6 border border-emerald-500/40 bg-emerald-500/[0.04] dark:bg-zinc-900/60 shadow-[0_0_25px_-5px_rgba(16,185,129,0.15)] space-y-3">
-            <div class="flex items-center gap-2 text-xs font-mono text-emerald-600 dark:text-emerald-400">
-              <Linkedin class="w-4 h-4" />
-              <span class="font-semibold uppercase tracking-wider">Quick Connect</span>
+        <!-- Sidebar / Editorial Ledger (5 cols) -->
+        <aside class="lg:col-span-5 divide-y divide-[rgba(14,17,22,0.12)] dark:divide-[rgba(245,245,242,0.14)] border-t border-b border-[rgba(14,17,22,0.12)] dark:border-[rgba(245,245,242,0.14)] h-fit">
+          <!-- Quick Connect -->
+          <div class="py-7 first:pt-7 space-y-3">
+            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-[#047857] dark:text-[#34D399]">
+              <Linkedin class="w-3.5 h-3.5" />
+              <span>Quick Connect</span>
             </div>
-            <h3 class="text-base font-bold text-zinc-900 dark:text-white">Direct Executive Message</h3>
-            <p class="text-xs text-zinc-600 dark:text-zinc-300 leading-relaxed">
+            <h3 class="font-serif text-2xl font-normal text-[#0E1116] dark:text-[#F5F5F2]">
+              Direct Executive Message
+            </h3>
+            <p class="font-sans text-xs sm:text-sm text-[#525864] dark:text-[#9CA3AF] leading-relaxed">
               Prefer direct professional outreach? Message me directly on LinkedIn for enterprise consulting, SSAM architecture advisory, or migration strategies.
             </p>
-            <a
-              href="https://www.linkedin.com/in/sabarish-k-6b979918/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn-primary w-full text-xs py-2.5 flex items-center justify-center gap-2 group/btn"
-              title="Message Sabarish Kamaraju on LinkedIn"
-            >
-              <Linkedin class="w-4 h-4" />
-              <span>Open LinkedIn Profile</span>
-              <ExternalLink class="w-3.5 h-3.5 group-hover/btn:translate-x-0.5 transition-transform" />
-            </a>
-          </div>
-
-          <!-- Availability Card -->
-          <div class="card-surface rounded-xl p-6 border border-zinc-200 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-900/40 shadow-sm space-y-3">
-            <div class="flex items-center gap-2 text-xs font-mono text-emerald-600 dark:text-emerald-400">
-              <span class="h-2 w-2 rounded-full bg-emerald-500 dark:bg-emerald-400 animate-ping"></span>
-              <span class="font-semibold uppercase tracking-wider">Advisory Status</span>
-            </div>
-            <h3 class="text-base font-bold text-zinc-900 dark:text-white">Advising Utilities, Energy &amp; Big 4 Engagements</h3>
-            <p class="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
-              Available for SAP Service and Asset Manager (SSAM) architectural roadmaps, legacy Syclo-Agentry modernization audits, offline-first field mobile strategy, and S/4HANA EAM integration reviews directly or via Big 4 consulting partnerships.
-            </p>
-            <div class="pt-2 border-t border-zinc-200 dark:border-zinc-800/60 flex items-center gap-2 text-xs font-mono text-zinc-500 dark:text-zinc-400">
-              <Clock class="w-3.5 h-3.5 text-zinc-400 dark:text-zinc-500" />
-              <span>Response SLA: Within 24 Business Hours</span>
-            </div>
-          </div>
-
-          <!-- Professional Profiles & Direct Links -->
-          <div class="card-surface rounded-xl p-6 border border-zinc-200 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-900/40 shadow-sm space-y-4">
-            <div class="text-xs font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400 font-semibold">
-              Professional Profile &amp; Network
-            </div>
-            <div class="space-y-2.5 text-xs">
+            <div class="pt-1">
               <a
                 href="https://www.linkedin.com/in/sabarish-k-6b979918/"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="flex items-center justify-between p-3 rounded-lg bg-zinc-50 dark:bg-zinc-950/60 border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500/50 text-zinc-700 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition-all group"
-                title="LinkedIn Profile: Sabarish Kamaraju"
+                class="w-full py-2.5 px-4 rounded-sm font-mono text-[11px] uppercase tracking-wider border border-[#0E1116] dark:border-[#F5F5F2] text-[#0E1116] dark:text-[#F5F5F2] hover:bg-[#0E1116] hover:text-[#F5F5F2] dark:hover:bg-[#F5F5F2] dark:hover:text-[#0E1116] transition-colors flex items-center justify-center gap-2"
+                title="Message Sabarish Kamaraju on LinkedIn"
               >
-                <div class="flex items-center gap-2.5">
-                  <Linkedin class="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-                  <span>LinkedIn Profile (/in/sabarish-k-6b979918/)</span>
-                </div>
-                <ExternalLink class="w-3.5 h-3.5 text-zinc-400 dark:text-zinc-500 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors" />
+                <Linkedin class="w-3.5 h-3.5" />
+                <span>Open LinkedIn Profile</span>
+                <ExternalLink class="w-3 h-3" />
               </a>
             </div>
           </div>
 
-          <!-- Verified Credly Certification Badges -->
-          <div class="card-surface rounded-xl p-6 border border-zinc-200 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-900/40 shadow-sm space-y-4">
-            <div class="text-xs font-mono uppercase tracking-wider text-zinc-500 dark:text-zinc-400 font-semibold flex items-center justify-between">
-              <span>Verified SAP Credentials</span>
-              <span class="text-[10px] text-emerald-600 dark:text-emerald-400 font-normal">Credly Official ↗</span>
+          <!-- Advisory Status -->
+          <div class="py-7 space-y-3">
+            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-[#047857] dark:text-[#34D399]">
+              <span class="h-1.5 w-1.5 rounded-full bg-[#047857] dark:bg-[#34D399]"></span>
+              <span>Advisory Status</span>
             </div>
-            <div class="space-y-2.5 text-xs">
+            <h3 class="font-serif text-2xl font-normal text-[#0E1116] dark:text-[#F5F5F2]">
+              Advising Utilities, Energy &amp; Big 4 Engagements
+            </h3>
+            <p class="font-sans text-xs sm:text-sm text-[#525864] dark:text-[#9CA3AF] leading-relaxed">
+              Available for SAP Service and Asset Manager (SSAM) architectural roadmaps, legacy Syclo-Agentry modernization audits, offline-first field mobile strategy, and S/4HANA EAM integration reviews directly or via Big 4 consulting partnerships.
+            </p>
+            <div class="flex items-center gap-2 pt-1 font-mono text-[11px] text-[#525864] dark:text-[#9CA3AF]">
+              <Clock class="w-3.5 h-3.5" />
+              <span>Response SLA: Within 24 Business Hours</span>
+            </div>
+          </div>
+
+          <!-- Professional Profiles -->
+          <div class="py-7 space-y-3">
+            <div class="font-mono text-[11px] uppercase tracking-[0.16em] text-[#525864] dark:text-[#9CA3AF]">
+              Professional Profile &amp; Network
+            </div>
+            <a
+              href="https://www.linkedin.com/in/sabarish-k-6b979918/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center justify-between py-2.5 px-3 rounded-sm border border-[rgba(14,17,22,0.14)] dark:border-[rgba(245,245,242,0.16)] bg-[#EFEEEA]/60 dark:bg-[#151921] text-xs font-sans text-[#0E1116] dark:text-[#D1D5DB] hover:border-[#047857] dark:hover:border-[#34D399] transition-colors"
+              title="LinkedIn Profile: Sabarish Kamaraju"
+            >
+              <span class="flex items-center gap-2.5">
+                <Linkedin class="w-3.5 h-3.5 text-[#047857] dark:text-[#34D399]" />
+                <span>LinkedIn (/in/sabarish-k-6b979918/)</span>
+              </span>
+              <ExternalLink class="w-3.5 h-3.5 text-[#525864] dark:text-[#9CA3AF]" />
+            </a>
+          </div>
+
+          <!-- Verified SAP Credentials -->
+          <div class="py-7 space-y-3">
+            <div class="flex items-center justify-between font-mono text-[11px] uppercase tracking-[0.16em] text-[#525864] dark:text-[#9CA3AF]">
+              <span>Verified SAP Credentials</span>
+              <span class="text-[#047857] dark:text-[#34D399]">Credly ↗</span>
+            </div>
+            <div class="space-y-2.5">
               <a
                 href="https://www.credly.com/badges/c0bdd6e0-8510-490a-a778-796466214a8c"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="flex items-center justify-between p-3 rounded-lg bg-zinc-50 dark:bg-zinc-950/60 border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500/50 text-zinc-700 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition-all group"
+                class="flex items-center justify-between p-3 rounded-sm border border-[rgba(14,17,22,0.14)] dark:border-[rgba(245,245,242,0.16)] bg-[#EFEEEA]/60 dark:bg-[#151921] hover:border-[#047857] dark:hover:border-[#34D399] transition-colors"
                 title="Verify Solution Architect on Credly"
               >
                 <div class="flex items-start gap-2.5">
-                  <Award class="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
+                  <Award class="w-4 h-4 text-[#047857] dark:text-[#34D399] mt-0.5 shrink-0" />
                   <div>
-                    <div class="font-semibold text-zinc-900 dark:text-zinc-200 group-hover:text-emerald-600 dark:group-hover:text-white">SAP Certified Solution Architect</div>
-                    <div class="text-[11px] text-zinc-500">SAP BTP &amp; SAP Business AI Platform</div>
+                    <div class="font-sans text-xs font-semibold text-[#0E1116] dark:text-[#F5F5F2]">
+                      SAP Certified Solution Architect
+                    </div>
+                    <div class="font-sans text-[11px] text-[#525864] dark:text-[#9CA3AF]">
+                      SAP BTP &amp; SAP Business AI Platform
+                    </div>
                   </div>
                 </div>
-                <ExternalLink class="w-3.5 h-3.5 text-zinc-400 dark:text-zinc-500 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 shrink-0 transition-colors" />
+                <ExternalLink class="w-3.5 h-3.5 text-[#525864] dark:text-[#9CA3AF] shrink-0" />
               </a>
 
               <a
                 href="https://www.credly.com/badges/d3adcc74-a03e-42a3-a681-6e7882ec088e"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="flex items-center justify-between p-3 rounded-lg bg-zinc-50 dark:bg-zinc-950/60 border border-zinc-200 dark:border-zinc-800 hover:border-emerald-500/50 text-zinc-700 dark:text-zinc-300 hover:text-zinc-900 dark:hover:text-white transition-all group"
+                class="flex items-center justify-between p-3 rounded-sm border border-[rgba(14,17,22,0.14)] dark:border-[rgba(245,245,242,0.16)] bg-[#EFEEEA]/60 dark:bg-[#151921] hover:border-[#047857] dark:hover:border-[#34D399] transition-colors"
                 title="Verify SAP Build Developer on Credly"
               >
                 <div class="flex items-start gap-2.5">
-                  <ShieldCheck class="w-4 h-4 text-emerald-600 dark:text-emerald-400 mt-0.5 shrink-0" />
+                  <ShieldCheck class="w-4 h-4 text-[#047857] dark:text-[#34D399] mt-0.5 shrink-0" />
                   <div>
-                    <div class="font-semibold text-zinc-900 dark:text-zinc-200 group-hover:text-emerald-600 dark:group-hover:text-white">SAP Certified Associate Developer</div>
-                    <div class="text-[11px] text-zinc-500">Low-Code/No-Code Developer – SAP Build</div>
+                    <div class="font-sans text-xs font-semibold text-[#0E1116] dark:text-[#F5F5F2]">
+                      SAP Certified Associate Developer
+                    </div>
+                    <div class="font-sans text-[11px] text-[#525864] dark:text-[#9CA3AF]">
+                      Low-Code/No-Code Developer – SAP Build
+                    </div>
                   </div>
                 </div>
-                <ExternalLink class="w-3.5 h-3.5 text-zinc-400 dark:text-zinc-500 group-hover:text-emerald-600 dark:group-hover:text-emerald-400 shrink-0 transition-colors" />
+                <ExternalLink class="w-3.5 h-3.5 text-[#525864] dark:text-[#9CA3AF] shrink-0" />
               </a>
             </div>
           </div>
 
-          <!-- Security & Privacy Standards -->
-          <div class="card-surface rounded-xl p-5 border border-zinc-200 dark:border-zinc-800/80 bg-white/80 dark:bg-zinc-900/40 shadow-sm space-y-2">
-            <div class="flex items-center gap-2 text-xs font-mono text-zinc-500 dark:text-zinc-400">
-              <ShieldCheck class="w-4 h-4 text-emerald-600 dark:text-emerald-400" />
-              <span class="font-semibold uppercase tracking-wider">NDA &amp; Confidentiality</span>
+          <!-- NDA & Confidentiality -->
+          <div class="py-7 space-y-2">
+            <div class="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-[#525864] dark:text-[#9CA3AF]">
+              <ShieldCheck class="w-3.5 h-3.5 text-[#047857] dark:text-[#34D399]" />
+              <span>NDA &amp; Confidentiality</span>
             </div>
-            <p class="text-xs text-zinc-600 dark:text-zinc-400 leading-relaxed">
+            <p class="font-sans text-xs text-[#525864] dark:text-[#9CA3AF] leading-relaxed">
               Standard mutual non-disclosure agreements (NDAs) supported prior to proprietary utility architecture, RFPs, or codebase reviews.
             </p>
           </div>
-        </div>
+        </aside>
       </div>
     </div>
   </section>
