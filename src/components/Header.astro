@@ -30,18 +30,18 @@ const isActive = (href: string) => {
   style="view-transition-name: site-header;"
 >
   <div class="container mx-auto h-full flex items-center justify-between px-4 sm:px-6">
-    <!-- Refined Editorial Wordmark -->
+    <!-- Boxed Editorial Wordmark -->
     <a
       href="/"
       data-astro-prefetch="hover"
-      class="font-mono text-[11px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-[#0E1116] dark:text-[#F5F5F2] hover:text-[#047857] dark:hover:text-[#34D399] transition-colors whitespace-nowrap focus:outline-none"
+      class="inline-flex items-center border-2 border-[#0E1116] dark:border-[#F5F5F2] px-2.5 py-1 font-sans text-[12px] sm:text-[14px] font-extrabold uppercase tracking-[0.06em] leading-none text-[#0E1116] dark:text-[#F5F5F2] hover:border-[#047857] hover:text-[#047857] dark:hover:border-[#34D399] dark:hover:text-[#34D399] transition-colors whitespace-nowrap focus:outline-none"
     >
       Sabarish Kamaraju
     </a>
 
     <!-- Desktop Navigation -->
-    <nav aria-label="Primary" class="hidden md:flex items-center gap-8">
-      {navLinks.map((link) => {
+    <nav aria-label="Primary" class="hidden md:flex items-center gap-7">
+      {navLinks.filter((l) => l.href !== '/contact').map((link) => {
         const active = isActive(link.href);
         return (
           <a
@@ -49,7 +49,7 @@ const isActive = (href: string) => {
             data-astro-prefetch="hover"
             aria-current={active ? 'page' : undefined}
             class:list={[
-              'relative py-1 font-mono text-[11px] uppercase tracking-[0.12em] transition-colors focus:outline-none',
+              'relative py-1 font-mono text-[12px] uppercase tracking-[0.12em] transition-colors focus:outline-none',
               active
                 ? 'text-[#0E1116] dark:text-[#F5F5F2] font-medium'
                 : 'text-[#525864] dark:text-[#9CA3AF] hover:text-[#0E1116] dark:hover:text-[#F5F5F2]',
@@ -62,6 +62,34 @@ const isActive = (href: string) => {
           </a>
         );
       })}
+
+      <!-- Outlined Contact Button with Envelope Icon -->
+      <a
+        href="/contact"
+        data-astro-prefetch="hover"
+        aria-current={isActive('/contact') ? 'page' : undefined}
+        class:list={[
+          'inline-flex items-center gap-2 border px-3.5 py-2 font-mono text-[12px] font-medium uppercase tracking-[0.14em] leading-none transition-colors whitespace-nowrap focus:outline-none',
+          isActive('/contact')
+            ? 'border-[#047857] bg-[#047857] text-[#F7F7F4] dark:border-[#34D399] dark:bg-[#34D399] dark:text-[#0E1116]'
+            : 'border-[#0E1116]/80 dark:border-[#F5F5F2]/80 text-[#0E1116] dark:text-[#F5F5F2] hover:bg-[#0E1116] hover:text-[#F7F7F4] dark:hover:bg-[#F5F5F2] dark:hover:text-[#0E1116]',
+        ]}
+      >
+        <svg
+          class="w-3.5 h-3.5 shrink-0"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.75"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <rect width="20" height="16" x="2" y="4" rx="2" />
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </svg>
+        <span>Contact</span>
+      </a>
 
       <!-- Subtle Theme Toggle -->
       <button
